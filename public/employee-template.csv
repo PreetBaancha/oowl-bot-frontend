@@ -1,0 +1,4 @@
+Full Name,WhatsApp Number,Role,Department,Employee ID,Email,Joining Date (YYYY-MM-DD),Employment Type (Full-time/Part-time/Contract/Intern),Active Status (ON/OFF),App Role (Manager/Employee)
+John Doe,+1234567890,Sales Manager,Sales,EMP001,john.doe@example.com,2026-06-01,Full-time,ON,Manager
+Jane Smith,+1987654321,Support Agent,Customer Service,EMP002,jane.smith@example.com,2026-06-05,Full-time,ON,Employee
+Bob Johnson,+1122334455,Accountant,Finance,EMP003,,2026-06-10,Contract,OFF,Employee
